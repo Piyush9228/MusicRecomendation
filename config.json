@@ -1,0 +1,27 @@
+{
+    "happy": {
+        "tempo": 120,
+        "scale": "major",
+        "instrument": 0
+    },
+    "sad": {
+        "tempo": 70,
+        "scale": "minor",
+        "instrument": 40
+    },
+    "calm": {
+        "tempo": 80,
+        "scale": "major",
+        "instrument": 14
+    },
+    "energetic": {
+        "tempo": 140,
+        "scale": "major",
+        "instrument": 30
+    },
+    "melancholic": {
+        "tempo": 75,
+        "scale": "minor",
+        "instrument": 41
+    }
+}
